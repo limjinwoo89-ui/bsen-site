@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홈페이지 관리자 | 사단법인 기업과공동체</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+<header class="a-header">
+  <div class="a-wrap a-header-inner">
+    <div class="a-brand">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21v-7" stroke="#F7F5EE" stroke-width="2" stroke-linecap="round"/><path d="M12 14c-4 0-6.5-2.6-6.5-6.2C5.5 5.2 8.2 3 12 3s6.5 2.2 6.5 4.8C18.5 11.4 16 14 12 14z" fill="#F7F5EE"/><path d="M8 21h8" stroke="#F7F5EE" stroke-width="2" stroke-linecap="round"/></svg></span>
+      <div><b>기업과공동체 홈페이지 관리자</b><span>사단법인 기업과공동체 · bsen-site /admin/</span></div>
+    </div>
+    <div class="a-header-actions">
+      <a class="a-link" href="../index.html" target="_blank" rel="noopener">사이트 보기 ↗</a>
+      <span class="a-pill" id="connPill">미연결</span>
+    </div>
+  </div>
+</header>
+
+<main class="a-wrap a-main">
+  <h1>홈페이지 관리</h1>
+  <p class="a-lead">공지사항 · 사업공고 · 유관기관 소식 글을 쓰고 고치면, GitHub를 통해 사이트에 반영됩니다.</p>
+
+  <section class="a-card">
+    <h2>처음이신가요? 3단계면 됩니다</h2>
+    <ol class="a-steps">
+      <li><b>1. GitHub 토큰 입력</b><span>아래 'GitHub 연결'에 토큰을 붙여넣고 [토큰 저장]을 누르세요. 토큰은 이 브라우저에만 저장되고 사이트 코드에는 들어가지 않습니다.</span></li>
+      <li><b>2. 글 쓰기</b><span>공지사항 / 사업공고 / 유관기관 소식 탭에서 [＋ 새 글 작성], 또는 목록에서 [수정]·[삭제]·[고정].</span></li>
+      <li><b>3. 저장 &amp; 배포</b><span>오른쪽 위 [저장 &amp; 배포]를 누르면 GitHub에 커밋되고 1~2분 뒤 사이트에 반영됩니다.</span></li>
+    </ol>
+  </section>
+
+  <section class="a-card">
+    <div class="a-card-head">
+      <h2>GitHub 연결</h2>
+      <span class="a-small">레포 <b>limjinwoo89-ui/bsen-site</b> · 브랜치 <b>main</b></span>
+    </div>
+    <div class="a-conn-row" style="margin-top:8px">
+      <label for="tokenInput">GitHub 토큰 (Personal Access Token)</label>
+      <input type="password" id="tokenInput" placeholder="github_pat_… 또는 ghp_…" autocomplete="off" spellcheck="false">
+      <div class="a-btn-row">
+        <button class="a-btn a-btn-green" id="btnSaveToken" type="button">토큰 저장</button>
+        <button class="a-btn" id="btnCheck" type="button">연결 확인</button>
+        <button class="a-btn a-btn-ghost" id="btnClearToken" type="button">토큰 지우기</button>
+      </div>
+    </div>
+    <p class="a-status" id="connStatus">토큰을 넣지 않아도 <b>미리보기 모드</b>로 편집할 수 있습니다. (이 브라우저에만 저장 → JSON 내보내기로 파일 직접 올리기)</p>
+    <details class="a-help">
+      <summary>토큰 만드는 방법 (1분) — GitHub fine-grained token</summary>
+      <ol>
+        <li><a class="a-link" style="color:var(--green)" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> 열기 (GitHub 로그인 상태)</li>
+        <li>Token name: 아무 이름 (예: <code>bsen-admin</code>) · Expiration: 원하는 기간</li>
+        <li>Repository access → <b>Only select repositories</b> → <b>bsen-site</b> 선택</li>
+        <li>Permissions → Repository permissions → <b>Contents: Read and write</b> 선택 → <b>Generate token</b></li>
+        <li>만들어진 토큰(<code>github_pat_…</code>)을 복사해 위 칸에 붙여넣고 [토큰 저장]</li>
+      </ol>
+      <p class="a-small">※ 클래식 토큰을 쓴다면 권한에서 <b>repo</b>만 체크하면 됩니다. 토큰은 이 브라우저의 localStorage에만 보관되고, 이 관리자 화면과 GitHub(api.github.com) 외에는 어디에도 전송하지 않습니다. 공용 PC에서는 [토큰 지우기]를 눌러 주세요.</p>
+    </details>
+  </section>
+
+  <div class="a-draft-banner" id="draftBanner" hidden>
+    <span id="draftBannerText">이 브라우저에 저장된 미배포 변경사항이 있습니다.</span>
+    <button class="a-btn" id="btnLoadDraft" type="button">불러오기</button>
+    <button class="a-btn a-btn-ghost" id="btnDiscardDraft" type="button">버리기</button>
+  </div>
+
+  <div class="a-toolbar">
+    <div class="a-tabs" role="tablist" aria-label="관리 항목">
+      <button class="a-tab is-active" type="button" role="tab" data-tab="notice">공지사항 <em id="cntNotice">0</em></button>
+      <button class="a-tab" type="button" role="tab" data-tab="bid">사업공고 <em id="cntBid">0</em></button>
+      <button class="a-tab" type="button" role="tab" data-tab="org">유관기관 소식 <em id="cntOrg">0</em></button>
+      <button class="a-tab" type="button" role="tab" data-tab="settings">사이트 설정</button>
+    </div>
+    <div class="a-toolbar-actions">
+      <button class="a-btn" id="btnNew" type="button">＋ 새 글 작성</button>
+      <button class="a-btn a-btn-primary" id="btnDeploy" type="button">저장 &amp; 배포</button>
+    </div>
+  </div>
+  <p class="a-deploy-status" id="deployStatus">데이터를 불러오는 중…</p>
+
+  <section class="a-card" id="listPanel">
+    <div class="a-list-tools">
+      <input type="search" id="adminSearch" placeholder="제목 검색" aria-label="목록 검색">
+      <button class="a-btn" id="btnExportPosts" type="button">posts.json 내보내기</button>
+      <label class="a-btn" style="cursor:pointer;margin:0">posts.json 불러오기<input type="file" id="importPosts" accept="application/json,.json" hidden></label>
+    </div>
+    <p class="a-small" id="adminListCount"></p>
+    <ul class="a-post-list" id="adminList"></ul>
+  </section>
+
+  <section class="a-card" id="settingsPanel" hidden>
+    <div class="a-card-head">
+      <h2>사이트 설정</h2>
+      <span class="a-small">바꾸면 바로 아래에 저장되고, 툴바의 <b>[저장 &amp; 배포]</b>로 사이트에 올라갑니다.</span>
+    </div>
+    <div id="settingsForm"></div>
+    <div class="a-btn-row" style="margin-top:6px">
+      <button class="a-btn" id="btnExportSite" type="button">site.json 내보내기</button>
+      <label class="a-btn" style="cursor:pointer;margin:0">site.json 불러오기<input type="file" id="importSite" accept="application/json,.json" hidden></label>
+    </div>
+  </section>
+</main>
+
+<div class="a-modal" id="editorModal" hidden>
+  <div class="a-modal-backdrop" id="editorBackdrop"></div>
+  <div class="a-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+    <div class="a-modal-head">
+      <h2 id="editorTitle">새 글 작성</h2>
+      <button class="a-modal-close" type="button" id="editorClose" aria-label="닫기">✕</button>
+    </div>
+    <form id="editorForm" class="a-form">
+      <input type="hidden" id="fId">
+      <div class="a-row2">
+        <div class="a-field">
+          <label for="fType">게시판</label>
+          <select id="fType">
+            <option value="notice">공지사항</option>
+            <option value="bid">사업공고</option>
+            <option value="org">유관기관 소식</option>
+          </select>
+        </div>
+        <div class="a-field">
+          <label for="fDate">작성일</label>
+          <input type="date" id="fDate" required>
+        </div>
+      </div>
+      <div class="a-field">
+        <label for="fTitle">제목</label>
+        <input type="text" id="fTitle" required>
+      </div>
+      <div class="a-row2">
+        <div class="a-field">
+          <label for="fBadge">배지 / 분류 <small>(목록에 표시 · 예: 생활안정 신용대출)</small></label>
+          <input type="text" id="fBadge">
+        </div>
+        <div class="a-field a-check">
+          <label><input type="checkbox" id="fPinned"> 상단 고정</label>
+        </div>
+      </div>
+      <div class="a-field">
+        <label for="fSummary">목록 요약 <small>(한 줄 · 비워도 됩니다)</small></label>
+        <input type="text" id="fSummary">
+      </div>
+      <div class="a-field">
+        <label for="fContent">본문 <small>(줄바꿈 = 새 문단 · HTML 몰라도 됩니다)</small></label>
+        <textarea id="fContent" rows="10"></textarea>
+      </div>
+      <div class="a-field">
+        <label for="fImages">이미지 주소 <small>(쉼표로 구분 · 예: assets/img/posts/176127677_1.jpg)</small></label>
+        <input type="text" id="fImages">
+      </div>
+      <div class="a-field">
+        <label for="fFiles">첨부파일 <small>(한 줄에 하나: 파일명|주소)</small></label>
+        <textarea id="fFiles" rows="3"></textarea>
+      </div>
+      <div class="a-field">
+        <label for="fSource">원문 링크 <small>(선택)</small></label>
+        <input type="url" id="fSource" placeholder="https://...">
+      </div>
+      <div class="a-form-actions">
+        <button class="a-btn a-btn-ghost" type="button" id="editorCancel">취소</button>
+        <button class="a-btn a-btn-green" type="submit" id="editorSubmit">적용 (아직 배포 전)</button>
+      </div>
+      <p class="a-small">※ [적용]을 누르면 목록에 반영되지만 아직 사이트에는 올라가지 않습니다. 꼭 <b>[저장 &amp; 배포]</b>를 눌러 주세요. 본문을 고쳐 저장하면 기존 서식(표·이미지 배치)은 일반 문단으로 바뀝니다.</p>
+    </form>
+  </div>
+</div>
+
+<div class="a-toast" id="toast" hidden></div>
+<script src="admin.js"></script>
+</body>
+</html>
