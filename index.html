@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>사단법인 기업과공동체 | 사회연대경제 · 사회적금융 · 서민금융</title>
 <meta name="description" content="사단법인 기업과공동체(BSEN) — 사회연대금융, 생활안정 신용대출, 사회적기업 육성, 지역상권 협력">
-<meta name="robots" content="noindex,nofollow">
 <meta name="publisher" content="사단법인 기업과공동체">
 <meta property="og:title" content="사단법인 기업과공동체 | 사회연대경제 · 사회적금융 · 서민금융">
 <meta property="og:description" content="사단법인 기업과공동체(BSEN) — 사회연대금융, 생활안정 신용대출, 사회적기업 육성, 지역상권 협력">
@@ -14,7 +13,6 @@
 </head>
 <body data-page="home">
 <a class="skip" href="#main">본문 바로가기</a>
-<div class="preview-bar">리뉴얼 미리보기 · 임시 주소 <b>limjinwoo89-ui.github.io/bsen-site</b> · 정식 전환 전 검토용 (bsen.co.kr DNS는 변경하지 않았습니다)</div>
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="사단법인 기업과공동체 홈">
@@ -70,13 +68,46 @@
           </div>
         </div>
         <div class="hero-visual">
-          <figure class="hero-photo">
-            <picture>
-              <source srcset="assets/img/vision-banner.webp" type="image/webp">
-              <img src="assets/img/vision-banner.jpg" alt="여러 사람의 손이 함께 모여 새싹을 감싸 쥔 VISION 배너" width="1536" height="1024">
-            </picture>
-            <figcaption class="hero-badge" data-bind="hero.photoCaption">VISION · 시민이 행복한 사회적가치 네트워크</figcaption>
-          </figure>
+          <div class="hero-carousel" id="heroCarousel" data-interval="4500" role="region" aria-roledescription="carousel" aria-label="기업과공동체 비전 배너">
+            <div class="hc-track">
+              <figure class="hero-slide is-active" data-slide="0" aria-hidden="false">
+                <picture>
+                  <source srcset="assets/img/vision-banner-1.webp" type="image/webp">
+                  <img src="assets/img/vision-banner-1.jpg" alt="손을 서로 잡고 있는 모습 — MISSION 배너" width="1200" height="500" decoding="async">
+                </picture>
+                <figcaption class="hero-badge">MISSION · 부산 사회적경제 생태계 조성 및 지역경제 활성화</figcaption>
+              </figure>
+              <figure class="hero-slide" data-slide="1" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/vision-banner-2.webp" type="image/webp">
+                  <img src="assets/img/vision-banner-2.jpg" alt="여러 사람의 손이 함께 모여 새싹을 감싸 쥔 VISION 배너" width="1200" height="800" decoding="async">
+                </picture>
+                <figcaption class="hero-badge">VISION · 시민이 행복한 사회적가치를 창출하는 네트워크</figcaption>
+              </figure>
+              <figure class="hero-slide" data-slide="2" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/vision-banner-3.webp" type="image/webp">
+                  <img src="assets/img/vision-banner-3.jpg" alt="손에 쥔 전구 — 경영이념 배너" width="1200" height="801" decoding="async">
+                </picture>
+                <figcaption class="hero-badge">경영이념 · 호혜 연대 소통 혁신</figcaption>
+              </figure>
+              <figure class="hero-slide" data-slide="3" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/img/vision-banner-4.webp" type="image/webp">
+                  <img src="assets/img/vision-banner-4.jpg" alt="회의 테이블에서 자료를 검토하는 모습 — 경영방침 배너" width="1200" height="800" decoding="async">
+                </picture>
+                <figcaption class="hero-badge">경영방침 · 사회적가치 창출 · 공유와 협력 · 지속가능한 목표 · 창조적인 조직문화</figcaption>
+              </figure>
+            </div>
+            <button class="hc-arrow hc-prev" type="button" aria-label="이전 배너"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button class="hc-arrow hc-next" type="button" aria-label="다음 배너"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            <div class="hc-dots" role="group" aria-label="배너 선택">
+              <button type="button" class="hc-dot is-active" data-go="0" aria-label="1번 배너: MISSION" aria-current="true"></button>
+              <button type="button" class="hc-dot" data-go="1" aria-label="2번 배너: VISION"></button>
+              <button type="button" class="hc-dot" data-go="2" aria-label="3번 배너: 경영이념"></button>
+              <button type="button" class="hc-dot" data-go="3" aria-label="4번 배너: 경영방침"></button>
+            </div>
+          </div>
           <div class="hero-float">
             <b data-bind="hero.floatTitle">생활안정 신용대출 · 성장 혁신 대출</b>
             <span data-bind="hero.floatText">서민금융진흥원 협력 · 생활안정 무담보·무보증 · 연 4~6% 고정금리</span>
@@ -384,7 +415,7 @@
     </div>
     <div class="f-bottom">
       <span>© 2026 사단법인 기업과공동체. All rights reserved.</span>
-      <span>이메일 무단수집 거부 · 이 페이지는 리뉴얼 미리보기(임시 주소)입니다.</span>
+      <span>이메일 무단수집 거부</span>
     </div>
   </div>
 </footer>

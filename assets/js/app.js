@@ -530,8 +530,70 @@
     });
   }
 
+  /* ---------------- 홈: 히어로 4장 배너 캐러셀 ---------------- */
+  function initHeroCarousel() {
+    var root = document.getElementById('heroCarousel');
+    if (!root) return;
+    var slides = $all('.hero-slide', root);
+    var dots = $all('.hc-dot', root);
+    var prevBtn = $('.hc-prev', root), nextBtn = $('.hc-next', root);
+    if (slides.length < 2) return;
+    var cur = 0;
+    var interval = parseInt(root.getAttribute('data-interval') || '4500', 10) || 4500;
+    var timer = null, paused = false;
+
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() { stop(); if (!paused) timer = setInterval(function () { go(cur + 1); }, interval); }
+    function go(i) {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function (s, k) {
+        var on = k === cur;
+        s.classList.toggle('is-active', on);
+        s.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
+      dots.forEach(function (d, k) {
+        var on = k === cur;
+        d.classList.toggle('is-active', on);
+        if (on) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+      });
+      start();
+    }
+
+    dots.forEach(function (d) {
+      d.addEventListener('click', function () { go(parseInt(d.getAttribute('data-go'), 10) || 0); });
+    });
+    if (prevBtn) prevBtn.addEventListener('click', function () { go(cur - 1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { go(cur + 1); });
+
+    // 마우스 호버 시 자동 전환 일시정지
+    root.addEventListener('mouseenter', function () { paused = true; stop(); });
+    root.addEventListener('mouseleave', function () { paused = false; start(); });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+
+    // 모바일 터치 스와이프 (좌우로 40px 이상)
+    var sx = 0, sy = 0, tracking = false;
+    root.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) return;
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY; tracking = true;
+    }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (!tracking) return; tracking = false;
+      var t = e.changedTouches && e.changedTouches[0]; if (!t) return;
+      var dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(cur + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+    });
+
+    start();
+  }
+
   /* ---------------- 시작 ---------------- */
   var page = document.body.getAttribute('data-page') || '';
+  initHeroCarousel();
   fetchJSON('data/site.json').then(applySite).catch(function () {});
   if (page === 'home') initHomeLatest();
   else if (PAGE_CFG[page]) initBoard(page);

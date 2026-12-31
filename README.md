@@ -1,10 +1,10 @@
-# bsen-site — 사단법인 기업과공동체 리뉴얼 미리보기
+# bsen-site — 사단법인 기업과공동체 홈페이지
 
-`bsen.co.kr` 리뉴얼(신나는조합 스타일)을 GitHub Pages 무료 호스팅으로 미리 보는 사이트입니다.
-**정식 전환 전 임시 주소**이며 `bsen.co.kr` DNS는 변경하지 않았습니다.
+`bsen.co.kr` 정식 홈페이지(신나는조합 스타일)를 GitHub Pages 무료 호스팅으로 운영합니다.
 
-- 사이트: https://limjinwoo89-ui.github.io/bsen-site/
-- 관리자: https://limjinwoo89-ui.github.io/bsen-site/admin/
+- 사이트: https://bsen.co.kr/
+- 관리자: https://bsen.co.kr/admin/
+- 임시 주소: https://limjinwoo89-ui.github.io/bsen-site/
 
 ## 구조
 
@@ -26,7 +26,7 @@
 ## 데이터 출처
 
 - 기존 `bsen.co.kr` 공개 게시판(`/review` 공지사항 21건, `/25` 유관기관공고 81건)과 홈페이지 공개 자료를 그대로 이관했습니다.
-- 게시글의 첨부파일 링크는 기존 `bsen.co.kr` 원문 파일 주소로 연결됩니다.
+- 게시글의 첨부파일 링크는 아임웹 CDN(`cdn.imweb.me`)의 원문 파일 주소로 연결됩니다(첨부 157개). 아임웹 계약이 끝나면 별도 보관·재연결이 필요합니다.
 - 지어낸 글이나 수치는 넣지 않았습니다.
 
 ## 관리자(/admin/) 사용
@@ -36,6 +36,8 @@
 3. **[저장 & 배포]** → GitHub Contents API로 `data/posts.json` · `data/site.json`에 커밋되고 1~2분 뒤 GitHub Pages에 반영됩니다.
 4. 토큰 없이도 미리보기 모드로 편집(브라우저 저장)과 JSON 내보내기/불러오기가 됩니다.
 
-## 정식 전환 시
+## 도메인 연결
 
-`bsen.co.kr`을 이 사이트로 연결하려면 가비아 DNS에 GitHub Pages 레코드(apex A 레코드 4개 + `www` CNAME → `limjinwoo89-ui.github.io`)를 설정하고, 레포에 `CNAME` 파일(`bsen.co.kr`)을 추가합니다.
+- `CNAME` 파일(`bsen.co.kr`)로 GitHub Pages 사용자 도메인을 연결했고, 가비아 DNS에서 루트 `@` A 레코드 4개(`185.199.108.153`~`111.153`)와 `www` CNAME(`limjinwoo89-ui.github.io`)만 변경했습니다.
+- `robots.txt`는 `Allow: /` · `Disallow: /admin/`이며, 공개 페이지의 `noindex`는 제거했습니다(`/admin/`만 `noindex,nofollow` 유지).
+- 홈 히어로는 기존 `bsen.co.kr` 4장 슬라이드(MISSION · VISION · 경영이념 · 경영방침)를 4.5초 자동 회전 캐러셀로 보여줍니다.
