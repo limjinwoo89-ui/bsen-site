@@ -268,42 +268,43 @@
     return out.join('');
   }
 
-  /* ---------------- 홈: 최신 소식 탭 ---------------- */
-  function initHomeLatest() {
-    var htabMore = { notice: 'news.html', org: 'orgnews.html' };
-    var htabName = { notice: '공지·사업공고', org: '유관기관 소식' };
-    $all('.htab').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var t = b.getAttribute('data-htab');
-        $all('.htab').forEach(function (x) { x.classList.toggle('is-active', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
-        $all('.hpanel').forEach(function (pn) { pn.hidden = (pn.getAttribute('data-hpanel') !== t); });
-        var more = document.getElementById('newsMore');
-        if (more) { more.setAttribute('href', htabMore[t]); more.textContent = htabName[t] + ' 전체 보기 ↗'; }
+  /* ---------------- 홈: 소식 3탭 (공지·사업공고 / 유관기관 공고 / 언론보도) ---------------- */
+  function initHomeNews() {
+    var tabs = $all('.news-tab');
+    var feeds = $all('.news-feed');
+    var plus = document.getElementById('newsPlus');
+    if (!tabs.length) return;
+    var MORE = {
+      notice: { href: 'news.html', label: '공지·사업공고 전체 목록 보기' },
+      org: { href: 'orgnews.html', label: '유관기관 공고 전체 목록 보기' },
+      press: { href: 'press.html', label: '언론보도 전체 목록 보기' }
+    };
+    function activate(t) {
+      if (!MORE[t]) return;
+      tabs.forEach(function (b) {
+        var on = b.getAttribute('data-newstab') === t;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      feeds.forEach(function (f) {
+        var on = f.getAttribute('data-newsfeed') === t;
+        f.hidden = !on;
+        f.classList.toggle('is-active', on);
+      });
+      if (plus) { plus.setAttribute('href', MORE[t].href); plus.setAttribute('aria-label', MORE[t].label); }
+    }
+    tabs.forEach(function (b, i) {
+      b.addEventListener('click', function () { activate(b.getAttribute('data-newstab')); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          var dir = e.key === 'ArrowRight' ? 1 : -1;
+          var next = tabs[(i + dir + tabs.length) % tabs.length];
+          next.focus(); activate(next.getAttribute('data-newstab'));
+        }
       });
     });
-
-    var boxes = $all('[data-latest]');
-    if (!boxes.length) return;
-    loadPosts().then(function (posts) {
-      boxes.forEach(function (box) {
-        var type = box.getAttribute('data-latest');
-        var limit = parseInt(box.getAttribute('data-limit') || '5', 10);
-        var list = sortPosts(posts.filter(function (p) { return p.type === type; })).slice(0, limit);
-        if (!list.length) { box.innerHTML = '<li class="news-item"><div class="empty-state">등록된 글이 없습니다.</div></li>'; return; }
-        box.innerHTML = list.map(function (p) {
-          return '<li class="news-item"><a class="news-btn" href="post.html?t=' + p.type + '&id=' + encodeURIComponent(p.id) + '">'
-            + '<span class="n-date">' + fmtDate(p.date) + '</span>'
-            + '<span class="n-main"><span class="n-top">' + badgesHTML(p) + '</span>'
-            + '<span class="n-title">' + esc(p.title) + '</span></span>'
-            + '<span class="n-views">' + (p.views ? '조회 ' + p.views : '') + '</span>'
-            + '</a></li>';
-        }).join('');
-      });
-      var countEls = { notice: $('[data-latest-count="notice"]'), org: $('[data-latest-count="org"]') };
-      Object.keys(countEls).forEach(function (t) {
-        if (countEls[t]) countEls[t].textContent = posts.filter(function (p) { return p.type === t; }).length + '건';
-      });
-    }).catch(function () { /* 홈은 정적 콘텐츠로도 동작 */ });
   }
 
   /* ---------------- 목록 페이지 ---------------- */
@@ -640,7 +641,7 @@
   var page = document.body.getAttribute('data-page') || '';
   initHeroCarousel();
   fetchJSON('data/site.json').then(applySite).catch(function () {});
-  if (page === 'home') initHomeLatest();
+  if (page === 'home') initHomeNews();
   else if (page === 'press') initPress();
   else if (PAGE_CFG[page]) initBoard(page);
   else if (page === 'post') initPost();
