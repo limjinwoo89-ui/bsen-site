@@ -1,12 +1,12 @@
 /* =====================================================================
    사단법인 기업과공동체 — bsen-site 공통 스크립트
-   - 모바일 메뉴 · 모달 · site.json 반영 · 게시판(공지/사업공고/유관기관) · 게시물 상세
+   - 모바일 메뉴 · 모달 · site.json 반영 · 게시판(공지·사업공고/유관기관/언론보도) · 게시물 상세
    ===================================================================== */
 (function () {
   'use strict';
 
-  var TYPE_LABEL = { notice: '공지사항', bid: '사업공고', org: '유관기관 소식' };
-  var TYPE_PAGE = { notice: 'news.html', bid: 'notices.html', org: 'orgnews.html' };
+  var TYPE_LABEL = { notice: '공지·사업공고', bid: '사업공고', org: '유관기관 소식', press: '언론보도' };
+  var TYPE_PAGE = { notice: 'news.html', bid: 'news.html', org: 'orgnews.html', press: 'press.html' };
 
   /* ---------------- 유틸 ---------------- */
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -270,8 +270,8 @@
 
   /* ---------------- 홈: 최신 소식 탭 ---------------- */
   function initHomeLatest() {
-    var htabMore = { notice: 'news.html', bid: 'notices.html', org: 'orgnews.html' };
-    var htabName = { notice: '공지사항', bid: '사업공고', org: '유관기관 소식' };
+    var htabMore = { notice: 'news.html', org: 'orgnews.html' };
+    var htabName = { notice: '공지·사업공고', org: '유관기관 소식' };
     $all('.htab').forEach(function (b) {
       b.addEventListener('click', function () {
         var t = b.getAttribute('data-htab');
@@ -299,7 +299,7 @@
             + '</a></li>';
         }).join('');
       });
-      var countEls = { notice: $('[data-latest-count="notice"]'), bid: $('[data-latest-count="bid"]'), org: $('[data-latest-count="org"]') };
+      var countEls = { notice: $('[data-latest-count="notice"]'), org: $('[data-latest-count="org"]') };
       Object.keys(countEls).forEach(function (t) {
         if (countEls[t]) countEls[t].textContent = posts.filter(function (p) { return p.type === t; }).length + '건';
       });
@@ -308,8 +308,7 @@
 
   /* ---------------- 목록 페이지 ---------------- */
   var PAGE_CFG = {
-    notices: { type: 'bid', pageSize: 10, label: '사업공고' },
-    news: { type: 'notice', pageSize: 10, label: '공지사항' },
+    news: { type: 'notice', pageSize: 10, label: '공지·사업공고' },
     orgnews: { type: 'org', pageSize: 15, label: '유관기관 소식' }
   };
 
@@ -506,7 +505,9 @@
       if (originEl) {
         if (p.sourceUrl) {
           originEl.hidden = false;
-          originEl.innerHTML = '이 게시물은 기존 bsen.co.kr 게시판에서 이관된 글입니다. · <a href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">원문 보기 ↗</a>';
+          var legacy = !p.origin || p.origin === 'bsen.co.kr 이관';
+          var originLead = legacy ? '이 게시물은 기존 bsen.co.kr 게시판에서 이관된 글입니다.' : '유관기관이 공고한 원문으로 연결됩니다.';
+          originEl.innerHTML = originLead + ' · <a href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">원문 보기 ↗</a>';
         } else { originEl.hidden = true; }
       }
 
@@ -591,11 +592,56 @@
     start();
   }
 
+  /* ---------------- 언론보도 페이지 (press.html) ---------------- */
+  function initPress() {
+    var listEl = document.getElementById('pressList');
+    if (!listEl) return;
+    var cards = $all('.press-card', listEl);
+    var chips = $all('[data-pchip]');
+    var form = document.getElementById('pressSearchForm');
+    var input = document.getElementById('pressSearchInput');
+    var countEl = document.getElementById('pressCount');
+    var emptyEl = document.getElementById('pressEmpty');
+    var total = cards.length;
+    var st = { chip: qs('cat') || '', q: qs('q') || '' };
+    if (input) input.value = st.q;
+    var validChip = function (v) { return chips.some(function (b) { return (b.getAttribute('data-pchip') || '') === v; }); };
+    if (st.chip && !validChip(st.chip)) st.chip = '';
+    cards.forEach(function (c) { c._hay = (c.textContent || '').toLowerCase(); });
+    function apply() {
+      var q = st.q.trim().toLowerCase();
+      var n = 0;
+      cards.forEach(function (c) {
+        var ok = (!st.chip || c.getAttribute('data-cat') === st.chip) && (!q || c._hay.indexOf(q) >= 0);
+        c.hidden = !ok;
+        if (ok) n++;
+      });
+      chips.forEach(function (b) {
+        var on = (b.getAttribute('data-pchip') || '') === st.chip;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (countEl) countEl.textContent = '전체 ' + n + '건' + (n !== total ? ' / ' + total + '건' : '');
+      if (emptyEl) emptyEl.hidden = n !== 0;
+      var params = [];
+      if (st.chip) params.push('cat=' + encodeURIComponent(st.chip));
+      if (st.q) params.push('q=' + encodeURIComponent(st.q));
+      try { history.replaceState(null, '', location.pathname + (params.length ? '?' + params.join('&') : '')); } catch (e) {}
+    }
+    chips.forEach(function (b) {
+      b.addEventListener('click', function () { st.chip = b.getAttribute('data-pchip') || ''; apply(); });
+    });
+    if (form) form.addEventListener('submit', function (e) { e.preventDefault(); st.q = input ? input.value : ''; apply(); });
+    if (input) input.addEventListener('input', function () { st.q = input.value; apply(); });
+    apply();
+  }
+
   /* ---------------- 시작 ---------------- */
   var page = document.body.getAttribute('data-page') || '';
   initHeroCarousel();
   fetchJSON('data/site.json').then(applySite).catch(function () {});
   if (page === 'home') initHomeLatest();
+  else if (page === 'press') initPress();
   else if (PAGE_CFG[page]) initBoard(page);
   else if (page === 'post') initPost();
 })();

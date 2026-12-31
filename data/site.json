@@ -30,15 +30,15 @@
    "#사회적기업성장",
    "#지역상권활성화"
   ],
-  "lead": "서민금융진흥원과 함께하는 생활안정 신용대출, 사회적기업 육성과 성장 지원, 전통시장·지역 상권 협력까지 — 부산에서 사회적경제 생태계를 만들어 갑니다.",
+  "lead": "서민금융진흥원 민간사업수행기관으로서 생활안정 신용대출, 사회적기업 육성과 성장 지원, 전통시장·지역 상권 협력까지 — 부산에서 사회적경제 생태계를 만들어 갑니다.",
   "photoCaption": "VISION · 시민이 행복한 사회적가치 네트워크",
   "floatTitle": "생활안정 신용대출 · 성장 혁신 대출",
-  "floatText": "서민금융진흥원 협력 · 생활안정 무담보·무보증 · 연 4~6% 고정금리"
+  "floatText": "서민금융진흥원 민간사업수행기관 · 생활안정 무담보·무보증 · 연 4~6% 고정금리"
  },
  "about": {
   "quote": "사람과 기업, 그리고 지역사회가 함께 성장하는 길을 찾기 위해 출발했습니다.",
   "text": "사단법인 기업과공동체는 사회적기업의 육성과 성장 지원, 투명한 기부문화, 사회적금융 활성화를 통해 모두가 더불어 살아가는 사회를 만들어가고 있습니다. 기부와 금융이 다시 사회로 선순환되는 구조를 만들어 가는 것이 기업과공동체가 존재하는 이유입니다.",
-  "mission": "부산 사회적경제 생태계 조성 및 지역경제 활성화",
+  "mission": "자영업자·소상공인·전통시장과 함께, 사회연대경제·금융으로 지속가능한 지역을 만듭니다",
   "vision": "시민이 행복한 사회적가치를 창출하는 네트워크",
   "idea": "호혜 · 연대 · 소통 · 혁신",
   "policy": "사회적가치 창출 · 공유와 협력 · 지속가능한 목표 · 창조적인 조직문화",
@@ -57,7 +57,7 @@
     "value": "59",
     "unit": "회",
     "label": "사회적경제기업 성장 촉진 대출 지원",
-    "note": "서민금융진흥원 협력 사업"
+    "note": "서민금융진흥원 민간사업수행기관 사업"
    },
    {
     "value": "94",
@@ -130,10 +130,10 @@
     "note": "2026-12-29 이관 기준 · bsen.co.kr /review"
    },
    {
-    "value": "81",
+    "value": "86",
     "unit": "건",
     "label": "유관기관 소식 게시물",
-    "note": "2026-12-29 이관 기준 · bsen.co.kr /25"
+    "note": "2026-12-31 기준 · 이관 81건 + 유관기관 원문 공고 5건"
    },
    {
     "value": "18",
@@ -142,10 +142,10 @@
     "note": "공지사항 게시글에서 자동 분류"
    },
    {
-    "value": "6",
+    "value": "7",
     "unit": "건",
     "label": "2026년 외부 언론보도",
-    "note": "국제뉴스 · 이로운넷 · 브릿지경제 · 이투데이"
+    "note": "국제뉴스 · 이로운넷 · 브릿지경제 · 이투데이 · 경남신문"
    },
    {
     "value": "5",
@@ -163,7 +163,7 @@
   "notes": {
    "finance": "기준일 2026-12-23 · 출처: bsen.co.kr 공개 자료(사회적금융 통계, 2026년 9차 공고, 창동·부림시장 업무협약 보도자료). 누적 지원 금액 등 공개 자료에서 확인되지 않은 수치는 지어내지 않으며, 집계 후 공개합니다.",
    "biz": "기준일 2026-12-23 · 출처: bsen.co.kr 공개 자료(추진사업 소개, 함께한 기업). 2026년 현재 공고 일정은 공지사항에서 확인해 주세요.",
-   "news": "기준일 2026-12-29 · 출처: bsen.co.kr 게시판 현황, KS커먼즈 보도 정리 자료. 누적 후원·기부금 현황은 공개 자료에서 확인되지 않아 집계 중입니다."
+   "news": "기준일 2026-12-31 · 출처: bsen.co.kr 게시판 현황, 언론보도 목록(data/press.json · press.html). 언론보도는 기업과공동체 보도 7건과 분야별 최신 언론보도를 함께 싶고, 누적 후원·기부금 현황은 공개 자료에서 확인되지 않아 집계 중입니다."
   }
  },
  "press": [
@@ -204,18 +204,54 @@
   }
  ],
  "partners": [
-  { "name": "서민금융진흥원", "logo": "assets/img/partners/p01.jpg" },
-  { "name": "부산광역시", "logo": "assets/img/partners/p02.jpg" },
-  { "name": "국세청", "logo": "assets/img/partners/p03.jpg" },
-  { "name": "부산도시공사", "logo": "assets/img/partners/p04.jpg" },
-  { "name": "부산과학기술대학교", "logo": "assets/img/partners/p05.jpg" },
-  { "name": "화신사이버대학교", "logo": "assets/img/partners/p06.jpg" },
-  { "name": "기술보증기금", "logo": "assets/img/partners/p07.jpg" },
-  { "name": "부경대학교", "logo": "assets/img/partners/p08.jpg" },
-  { "name": "신용보증기금", "logo": "assets/img/partners/p09.jpg" },
-  { "name": "부산광역시사회서비스원", "logo": "assets/img/partners/p10.jpg" },
-  { "name": "한국사회적기업진흥원", "logo": "assets/img/partners/p11.jpg" },
-  { "name": "한국마사회", "logo": "assets/img/partners/p12.jpg" }
+  {
+   "name": "서민금융진흥원",
+   "logo": "assets/img/partners/p01.jpg"
+  },
+  {
+   "name": "부산광역시",
+   "logo": "assets/img/partners/p02.jpg"
+  },
+  {
+   "name": "국세청",
+   "logo": "assets/img/partners/p03.jpg"
+  },
+  {
+   "name": "부산도시공사",
+   "logo": "assets/img/partners/p04.jpg"
+  },
+  {
+   "name": "부산과학기술대학교",
+   "logo": "assets/img/partners/p05.jpg"
+  },
+  {
+   "name": "화신사이버대학교",
+   "logo": "assets/img/partners/p06.jpg"
+  },
+  {
+   "name": "기술보증기금",
+   "logo": "assets/img/partners/p07.jpg"
+  },
+  {
+   "name": "부경대학교",
+   "logo": "assets/img/partners/p08.jpg"
+  },
+  {
+   "name": "신용보증기금",
+   "logo": "assets/img/partners/p09.jpg"
+  },
+  {
+   "name": "부산광역시사회서비스원",
+   "logo": "assets/img/partners/p10.jpg"
+  },
+  {
+   "name": "한국사회적기업진흥원",
+   "logo": "assets/img/partners/p11.jpg"
+  },
+  {
+   "name": "한국마사회",
+   "logo": "assets/img/partners/p12.jpg"
+  }
  ],
  "history": [
   {
@@ -244,7 +280,7 @@
   },
   {
    "date": "2020.01~현재",
-   "title": "서민금융진흥원 협력 대출 사업",
+   "title": "서민금융진흥원 민간사업수행기관 대출 사업",
    "desc": "사회적경제기업 성장 촉진 대출 지원사업 · 생활안정지원대출 (부산·경남)",
    "tag": "금융"
   },
@@ -281,7 +317,7 @@
   {
    "date": "2026.03~12",
    "title": "2026년 생활안정 신용대출 1~9차 · 성장 혁신 대출 1~7차",
-   "desc": "서민금융진흥원과 함께하는 2026년 대출 사업 공고 (공지사항·사업공고 게시판)",
+   "desc": "서민금융진흥원 민간사업수행기관 2026년 대출 사업 공고 (공지·사업공고 게시판)",
    "tag": "금융"
   },
   {

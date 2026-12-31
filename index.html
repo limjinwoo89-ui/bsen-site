@@ -11,6 +11,8 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body data-page="home">
@@ -29,9 +31,9 @@
         <a href="projects.html">추진사업</a>
         <div class="submenu"><a href="projects.html#finance">사회적금융</a><a href="projects.html#loan">생활안정 신용대출</a><a href="projects.html#growth">성장혁신 대출</a><a href="projects.html#education">금융교육</a><a href="projects.html#enterprise">사회적기업 육성</a><a href="projects.html#region">지역협력</a></div>
       </div>
-      <a href="notices.html">사업공고</a>
-      <a href="news.html">공지사항</a>
+      <a href="news.html">공지·사업공고</a>
       <a href="orgnews.html">유관기관 소식</a>
+      <a href="press.html">언론보도</a>
     </nav>
     <div class="header-actions">
       <a class="btn-donate" href="donate.html">기부·후원 문의</a>
@@ -45,9 +47,9 @@
     <div class="m-sub"><a href="about.html#greeting">인사말</a><a href="about.html#history">연혁</a><a href="about.html#location">오시는 길</a><a href="about.html#transparency">정관·투명경영</a></div>
     <a href="projects.html">추진사업</a>
     <div class="m-sub"><a href="projects.html#finance">사회적금융</a><a href="projects.html#loan">생활안정 신용대출</a><a href="projects.html#growth">성장혁신 대출</a><a href="projects.html#education">금융교육</a><a href="projects.html#enterprise">사회적기업 육성</a><a href="projects.html#region">지역협력</a></div>
-    <a href="notices.html">사업공고</a>
-    <a href="news.html">공지사항</a>
+    <a href="news.html">공지·사업공고</a>
     <a href="orgnews.html">유관기관 소식</a>
+    <a href="press.html">언론보도</a>
     <a href="donate.html">기부·후원 문의</a>
   </nav>
 </header>
@@ -62,10 +64,11 @@
           <ul class="hero-tags" data-site-tags="hero.tags" aria-label="핵심 사업">
             <li>#사회연대금융</li><li>#생활안정자금</li><li>#사회적기업성장</li><li>#지역상권활성화</li>
           </ul>
-          <p class="hero-lead" data-bind="hero.lead">서민금융진흥원과 함께하는 생활안정 신용대출, 사회적기업 육성과 성장 지원, 전통시장·지역 상권 협력까지 — 부산에서 사회적경제 생태계를 만들어 갑니다.</p>
+          <p class="hero-lead" data-bind="hero.lead">서민금융진흥원 민간사업수행기관으로서 생활안정 신용대출, 사회적기업 육성과 성장 지원, 전통시장·지역 상권 협력까지 — 부산에서 사회적경제 생태계를 만들어 갑니다.</p>
           <div class="hero-actions">
             <a class="btn btn-cream" href="projects.html">진행 중인 사업 보기</a>
-            <a class="btn btn-ghost" href="tel:0517108389" data-bind="org.loanPhone" data-bind-href="org.loanPhone" data-href-prefix="tel:">상담 051-710-8389</a>
+            <a class="btn btn-ghost" href="tel:0517108389" data-bind-href="org.loanPhone" data-href-prefix="tel:">대출 상담 051-710-8389</a>
+            <a class="btn btn-ghost" href="tel:0518038388" data-bind-href="org.phone" data-href-prefix="tel:">대표 전화 051-803-8388</a>
           </div>
         </div>
         <div class="hero-visual">
@@ -76,7 +79,7 @@
                   <source srcset="assets/img/vision-banner-1.webp" type="image/webp">
                   <img src="assets/img/vision-banner-1.jpg" alt="손을 서로 잡고 있는 모습 — MISSION 배너" width="1200" height="500" decoding="async">
                 </picture>
-                <figcaption class="hero-badge">MISSION · 부산 사회적경제 생태계 조성 및 지역경제 활성화</figcaption>
+                <figcaption class="hero-badge">MISSION · 자영업자·소상공인·전통시장과 함께, 사회연대경제·금융으로 지속가능한 지역을 만듭니다</figcaption>
               </figure>
               <figure class="hero-slide" data-slide="1" aria-hidden="true">
                 <picture>
@@ -111,7 +114,7 @@
           </div>
           <div class="hero-float">
             <b data-bind="hero.floatTitle">생활안정 신용대출 · 성장 혁신 대출</b>
-            <span data-bind="hero.floatText">서민금융진흥원 협력 · 생활안정 무담보·무보증 · 연 4~6% 고정금리</span>
+            <span data-bind="hero.floatText">서민금융진흥원 민간사업수행기관 · 생활안정 무담보·무보증 · 연 4~6% 고정금리</span>
           </div>
         </div>
       </div>
@@ -120,7 +123,7 @@
 
   <div class="trust-strip" role="list" aria-label="핵심 안내">
     <div class="wrap">
-      <div class="trust-item" role="listitem"><span class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9 10v9M15 10v9M19 10v9"/><path d="M3 19h18"/></svg></span>서민금융진흥원 협력</div>
+      <div class="trust-item" role="listitem"><span class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9 10v9M15 10v9M19 10v9"/><path d="M3 19h18"/></svg></span>서민금융진흥원 민간사업수행기관</div>
       <div class="trust-item" role="listitem"><span class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>부산 · 울산 · 경남 · 대구 · 경북</div>
       <div class="trust-item" role="listitem"><span class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2.2 2.2L15 10"/></svg></span>무담보 · 무보증 · 수수료 없음</div>
       <div class="trust-item" role="listitem"><span class="ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>평일 10:00~17:00 전화 상담</div>
@@ -149,7 +152,7 @@
           <div class="p-media icon burg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.2"/></svg><span class="p-status closed">마감 · 상시 상담 안내</span><span class="p-tag fin">사회연대금융</span></div>
           <div class="p-body">
             <h3 class="p-title">생활안정 신용대출</h3>
-            <p class="p-desc">저소득·일반 근로자와 자영업자(소상공인·프리랜서)의 주거·교육·의료 자금을 돕는 서민금융진흥원 협력 사업입니다.</p>
+            <p class="p-desc">저소득·일반 근로자와 자영업자(소상공인·프리랜서)의 주거·교육·의료 자금을 돕는 서민금융진흥원 민간사업수행기관 사업입니다.</p>
             <ul class="p-facts"><li>최대 1,000만 원</li><li>연 4~6% 고정금리</li><li>무담보·무보증</li></ul>
             <span class="p-link">자세히 보기</span>
           </div>
@@ -158,8 +161,8 @@
           <div class="p-media icon "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/></svg><span class="p-status closed">공고 종료 · 상시 상담 안내</span><span class="p-tag fin">사회연대금융</span></div>
           <div class="p-body">
             <h3 class="p-title">사회적경제기업 성장 혁신 대출</h3>
-            <p class="p-desc">서민금융진흥원과 함께하는 사회적경제기업 성장 촉진 대출 지원사업입니다. 2020년부터 부산·경남 지역 사회적경제기업을 지원해 왔습니다.</p>
-            <ul class="p-facts"><li>성장 촉진 대출</li><li>서민금융진흥원 협력</li><li>누적 59회 지원</li></ul>
+            <p class="p-desc">서민금융진흥원 민간사업수행기관으로 수행하는 사회적경제기업 성장 촉진 대출 지원사업입니다. 2020년부터 부산·경남 지역 사회적경제기업을 지원해 왔습니다.</p>
+            <ul class="p-facts"><li>성장 촉진 대출</li><li>서민금융진흥원 민간사업수행기관</li><li>누적 59회 지원</li></ul>
             <span class="p-link">자세히 보기</span>
           </div>
         </a>
@@ -221,7 +224,7 @@
             <span class="num">02</span><span class="t"><b>기업 · 지역 지원</b><span class="sub">사회적기업 육성 · 생태계 조성</span></span>
           </button>
           <button class="itab" type="button" role="tab" id="tab-news" aria-selected="false" aria-controls="panel-news" data-tab="news" tabindex="-1">
-            <span class="num">03</span><span class="t"><b>소식 · 알림</b><span class="sub">공지사항 · 유관기관 소식 · 언론</span></span>
+            <span class="num">03</span><span class="t"><b>소식 · 알림</b><span class="sub">공지·사업공고 · 유관기관 소식 · 언론</span></span>
           </button>
         </div>
         <div class="impact-panel">
@@ -311,7 +314,7 @@
           <a class="btn btn-green btn-sm" href="about.html">법인소개 자세히 보기 →</a>
         </div>
         <div class="mv-grid" aria-label="미션과 비전">
-          <div class="mv"><b>MISSION</b><span data-bind="about.mission">부산 사회적경제 생태계 조성 및 지역경제 활성화</span></div>
+          <div class="mv"><b>MISSION</b><span data-bind="about.mission">자영업자·소상공인·전통시장과 함께, 사회연대경제·금융으로 지속가능한 지역을 만듭니다</span></div>
           <div class="mv"><b>VISION</b><span data-bind="about.vision">시민이 행복한 사회적가치를 창출하는 네트워크</span></div>
           <div class="mv wide"><b>경영이념</b><span data-bind="about.idea">호혜 · 연대 · 소통 · 혁신</span></div>
           <div class="mv wide"><b>경영방침</b><span data-bind="about.policy">사회적가치 창출 · 공유와 협력 · 지속가능한 목표 · 창조적인 조직문화</span></div>
@@ -333,24 +336,22 @@
         <div class="panel">
           <div class="panel-head">
             <div class="htabs" role="tablist" aria-label="소식 분류">
-              <button class="htab is-active" type="button" role="tab" aria-selected="true" data-htab="notice">공지사항</button>
-              <button class="htab" type="button" role="tab" aria-selected="false" data-htab="bid">사업공고</button>
+              <button class="htab is-active" type="button" role="tab" aria-selected="true" data-htab="notice">공지·사업공고</button>
               <button class="htab" type="button" role="tab" aria-selected="false" data-htab="org">유관기관 소식</button>
             </div>
-            <a class="more" id="newsMore" href="news.html">공지사항 전체 보기 ↗</a>
+            <a class="more" id="newsMore" href="news.html">공지·사업공고 전체 보기 ↗</a>
           </div>
           <div class="hpanel" data-hpanel="notice"><ul class="news-list" data-latest="notice" data-limit="5"><li class="news-item"><div class="empty-state">불러오는 중…</div></li></ul></div>
-          <div class="hpanel" data-hpanel="bid" hidden><ul class="news-list" data-latest="bid" data-limit="5"></ul></div>
           <div class="hpanel" data-hpanel="org" hidden><ul class="news-list" data-latest="org" data-limit="5"></ul></div>
         </div>
         <div class="side-stack">
           <div class="panel">
             <div class="panel-head">
               <h3>언론보도</h3>
-              <span class="more" style="color:var(--muted);cursor:default">2026 · 7건</span>
+              <a class="more" href="press.html">전체 보도 보기 ↗</a>
             </div>
-            <ul class="press-list"><li><a href="https://www.knnews.co.kr/news/articleView.php?idxno=1558505" target="_blank" rel="noopener"><span class="press-date">2026.12.28</span><span class="press-out">경남신문</span></a></li><li><a href="https://www.gukjenews.com/news/articleView.html?idxno=3768936" target="_blank" rel="noopener"><span class="press-date">2026.12.01</span><span class="press-out">국제뉴스</span></a></li><li><a href="https://www.eroun.net/news/articleView.html?idxno=81228" target="_blank" rel="noopener"><span class="press-date">2026.05.20</span><span class="press-out">이로운넷</span></a></li><li><a href="https://www.viva100.com/article/20260430500358" target="_blank" rel="noopener"><span class="press-date">2026.04.30</span><span class="press-out">브릿지경제</span></a></li><li><a href="https://www.eroun.net/news/articleView.html?idxno=79376" target="_blank" rel="noopener"><span class="press-date">2026.04.29</span><span class="press-out">이로운넷</span></a></li><li><a href="https://www.gukjenews.com/news/articleView.html?idxno=3568939" target="_blank" rel="noopener"><span class="press-date">2026.04.28</span><span class="press-out">국제뉴스</span></a></li><li><a href="https://www.etoday.co.kr/news/view/2580074" target="_blank" rel="noopener"><span class="press-date">2026.04.28</span><span class="press-out">이투데이</span></a></li></ul>
-            <p class="press-note">각 매체의 원문 기사로 연결됩니다. (KS커먼즈 보도 정리 자료 기준)</p>
+            <ul class="press-list"><li class="press-item"><a href="https://www.kwnews.co.kr/article/20261230500344" target="_blank" rel="noopener"><span class="press-item-top"><span class="press-cat soc">사회적기업</span><span class="press-out">강원일보</span><span class="press-date">2026.12.31</span></span><span class="press-h-title">[지속가능한 춘천 사회연대] “사회적기업 판로 확대 통한 사회적 경제 활성화, 지역순환 경제 구축 필요”</span></a></li><li class="press-item"><a href="https://www.etoday.co.kr/news/view/2667262" target="_blank" rel="noopener"><span class="press-item-top"><span class="press-cat soc">사회적기업</span><span class="press-out">이투데이</span><span class="press-date">2026.12.31</span></span><span class="press-h-title">서울특별시 사회적경제지원센터, ‘2026 성과공유회’ 성료</span></a></li><li class="press-item"><a href="https://www.yna.co.kr/view/AKR20261224119200063" target="_blank" rel="noopener"><span class="press-item-top"><span class="press-cat sse">사회연대경제</span><span class="press-out">연합뉴스</span><span class="press-date">2026.12.30</span></span><span class="press-h-title">[충남의 공론장] 농촌 돌봄·빈집 문제…사회연대경제가 해법 될까</span></a></li><li class="press-item"><a href="https://ggieum.com/View.aspx?No=4380357" target="_blank" rel="noopener"><span class="press-item-top"><span class="press-cat coop">협동조합</span><span class="press-out">경기이음뉴스</span><span class="press-date">2026.12.30</span></span><span class="press-h-title">협동조합 지원 예산 818억 원, 역대 최대… 사회적협동조합 포함 범위 주목</span></a></li><li class="press-item"><a href="https://www.knnews.co.kr/news/articleView.php?idxno=1558505" target="_blank" rel="noopener"><span class="press-item-top"><span class="press-cat own">기업과공동체</span><span class="press-out">경남신문</span><span class="press-date">2026.12.28</span></span><span class="press-h-title">기업과공동체-마산합포구상권활성화위원회 업무협약</span></a></li></ul>
+            <p class="press-note">각 매체의 원문 기사로 연결됩니다. · 전체 25건 (기업과공동체 보도 7건 · 분야별 언론보도 18건)</p>
           </div>
           <div class="cta-card" id="transparency">
             <p class="k">TRANSPARENCY · 후원</p>
@@ -388,9 +389,9 @@
         <div class="f-links">
           <a href="about.html">법인소개</a>
           <a href="projects.html">추진사업</a>
-          <a href="notices.html">사업공고</a>
-          <a href="news.html">공지사항</a>
+          <a href="news.html">공지·사업공고</a>
           <a href="orgnews.html">유관기관 소식</a>
+          <a href="press.html">언론보도</a>
           <a href="donate.html">기부·후원 문의</a>
         </div>
         <div class="f-links">

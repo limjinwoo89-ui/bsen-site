@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T07:30:00+09:00",
+ "updatedAt": "2026-12-31T23:59:00+09:00",
  "generatedBy": "bsen-site build_data.py",
  "posts": [
   {
@@ -652,588 +652,94 @@
    "origin": "bsen.co.kr 이관"
   },
   {
-   "id": "bid-176127677",
-   "type": "bid",
-   "title": "2026년 9차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-12-01",
-   "views": 369,
-   "pinned": true,
-   "badge": "생활안정 신용대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/176127677_1.jpg\" alt=\"caf394a56dc86.png\" loading=\"lazy\"></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/176127677_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "개인대출_붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/f29a95ae29ca4.zip"
-    },
-    {
-     "name": "(공고)_2026년_제9차__서민생활안정_신용대출사업.hwp",
-     "size": "2611KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/6191bcbb08bcc.hwp"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=176127677&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "176127677",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-176127677"
-  },
-  {
-   "id": "bid-175372755",
-   "type": "bid",
-   "title": "2026년 8차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-11-02",
-   "views": 503,
-   "pinned": true,
-   "badge": "생활안정 신용대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/175372755_1.jpg\" alt=\"2923c8e0eff1d.png\" loading=\"lazy\"></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/175372755_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고)_2026년_제8차__서민생활안정_신용대출사업.hwp",
-     "size": "2624KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/2fb59f9db85ee.hwp"
-    },
-    {
-     "name": "개인대출_붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/14d8ad7e18e03.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=175372755&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "175372755",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-175372755"
-  },
-  {
-   "id": "bid-175268755",
-   "type": "bid",
-   "title": "2026년 7차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2026-10-26",
-   "views": 470,
-   "pinned": true,
-   "badge": "성장혁신 대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/175268755_1.jpg\" alt=\"4d15ea5815197.png\" loading=\"lazy\"></p></div>",
-   "images": [
-    "assets/img/posts/175268755_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "기업대출_붙임파일.zip",
-     "size": "2798KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/b64213bcb843c.zip"
-    },
-    {
-     "name": "(공고)_2026년_7차_서민금융진흥원과_함께하는_사회적경제기업_성장_혁신_대출_사업.hwp",
-     "size": "79KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/66fadff98843f.hwp"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=175268755&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "175268755",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-175268755"
-  },
-  {
-   "id": "bid-174920269",
-   "type": "bid",
-   "title": "2026년 7차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-10-01",
-   "views": 707,
-   "pinned": true,
-   "badge": "생활안정 신용대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/174920269_1.jpg\" alt=\"48b3ed59b241e.png\" loading=\"lazy\"></p><p><br></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/174920269_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고)_2026년_제7차__서민생활안정_신용대출사업.hwp",
-     "size": "2611KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/082872bf33465.hwp"
-    },
-    {
-     "name": "개인대출_붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/06ef084522170.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=174920269&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "174920269",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-174920269"
-  },
-  {
-   "id": "bid-173870150",
-   "type": "bid",
-   "title": "2026년 6차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-09-08",
-   "views": 608,
+   "id": "org-20261231-01",
+   "type": "org",
+   "title": "[한국사회적기업진흥원] 2027년 사회적기업 이차보전 지원사업 공고 (1.1.(금)~)",
+   "date": "2026-12-31",
+   "views": 0,
    "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/173870150_1.jpg\" alt=\"2b068f3c1a0ac.png\" loading=\"lazy\"></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/173870150_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고)_2026년_제6차__서민생활안정_신용대출사업.hwp",
-     "size": "824KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/d9c15960528b0.hwp"
-    },
-    {
-     "name": "개인대출_붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/d6124c14346ac.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=173870150&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "173870150",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-173870150"
-  },
-  {
-   "id": "bid-172839235",
-   "type": "bid",
-   "title": "2026년 5차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-08-03",
-   "views": 636,
-   "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/172839235_1.jpg\" alt=\"d38cf459fd681.png\" loading=\"lazy\"></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/172839235_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "개인대출_붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/f35af823f2565.zip"
-    },
-    {
-     "name": "(공고)_2026년_제5차__서민생활안정_신용대출사업.hwp",
-     "size": "1197KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/9f73bdaf6e2a2.hwp"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=172839235&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "172839235",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-172839235"
-  },
-  {
-   "id": "bid-172839210",
-   "type": "bid",
-   "title": "2026년 5차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2026-08-03",
-   "views": 610,
-   "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/172839210_1.jpg\" alt=\"eb6e4d5d6d442.jpg\" loading=\"lazy\"></p></div>",
-   "images": [
-    "assets/img/posts/172839210_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "기업대출_붙임파일.zip",
-     "size": "2798KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/db6ef4a85e0af.zip"
-    },
-    {
-     "name": "(공고)_2026년_5차_서민금융진흥원과_함께하는_사회적경제기업_성장_혁신_대출_사업.hwp",
-     "size": "77KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/22a554a1e432c.hwp"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=172839210&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "172839210",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-172839210"
-  },
-  {
-   "id": "bid-172084286",
-   "type": "bid",
-   "title": "2026년 4차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-06-29",
-   "views": 388,
-   "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/172084286_1.jpg\" alt=\"d033aba8ac948.jpg\" loading=\"lazy\"></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/172084286_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고)_2026년_제4차__생활안정_신용대출사업.hwp",
-     "size": "308KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/b2c5d6a74e223.hwp"
-    },
-    {
-     "name": "개인대출 붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/39afb0021cb66.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=172084286&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "172084286",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-172084286"
-  },
-  {
-   "id": "bid-172084263",
-   "type": "bid",
-   "title": "2026년 4차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2026-06-29",
-   "views": 703,
-   "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/172084263_1.jpg\" alt=\"af89cdf254f99.jpg\" loading=\"lazy\"></p></div>",
-   "images": [
-    "assets/img/posts/172084263_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고)_2026년_4차_서민금융진흥원과_함께하는_사회적경제기업_성장_혁신_대출_사업.hwp",
-     "size": "78KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/89d9b23f7fba1.hwp"
-    },
-    {
-     "name": "기업대출 붙임파일.zip",
-     "size": "2798KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/3e39b1c35ee7b.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=172084263&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "172084263",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-172084263"
-  },
-  {
-   "id": "bid-171359776",
-   "type": "bid",
-   "title": "2026년 3차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-05-19",
-   "views": 499,
-   "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 ",
-   "content": "(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 위한 신용 대출 사업을 실시하오니, 많은 참여 바랍니다.\n\n2026년 5월 19일\n\n사단법인 기업과공동체 이사장",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/171359776_1.jpg\" alt=\"c9f147cd5278e.jpg\" loading=\"lazy\"></p><p>(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 위한 신용 대출 사업을 실시하오니, 많은 참여 바랍니다.</p><p><br></p><p> </p><p><br></p><p>2026년 5월 19일</p><p>사단법인 기업과공동체 이사장</p></div>",
-   "images": [
-    "assets/img/posts/171359776_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고)_2026년_제3차__생활안정_신용대출사업 (1).hwp",
-     "size": "316KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/9ecd042a18c12.hwp"
-    },
-    {
-     "name": "개인대출 붙임파일.zip",
-     "size": "509KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/525fcc0639cf2.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=171359776&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "171359776",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-171359776"
-  },
-  {
-   "id": "bid-171355855",
-   "type": "bid",
-   "title": "2026년 3차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2026-05-19",
-   "views": 335,
-   "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/171355855_1.jpg\" alt=\"50bdf93b59dd5.png\" loading=\"lazy\"></p></div>",
-   "images": [
-    "assets/img/posts/171355855_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2026년 3차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업.hwp",
-     "size": "149KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/8ee0bbddf4f3d.hwp"
-    },
-    {
-     "name": "기업대출 붙임파일.zip",
-     "size": "2798KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/f08e376f3ba96.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=171355855&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "171355855",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-171355855"
-  },
-  {
-   "id": "bid-170842032",
-   "type": "bid",
-   "title": "2026년 2차 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 공고",
-   "date": "2026-04-14",
-   "views": 455,
-   "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 ",
-   "content": "(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 위한 신용 대출 사업을 실시하오니, 많은 참여 바랍니다.\n\n2026년 4월 14일\n\n사단법인 기업과공동체 이사장",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/170842032_1.jpg\" alt=\"e42f60225db61.png\" loading=\"lazy\"></p><p>(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 위한 신용 대출 사업을 실시하오니, 많은 참여 바랍니다.</p><p> </p><p>2026년 4월 14일</p><p>사단법인 기업과공동체 이사장</p><p><br></p><p><br></p></div>",
-   "images": [
-    "assets/img/posts/170842032_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2026년 제2차  생활안정 신용대출사업.hwp",
-     "size": "291KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/c896872170811.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "593KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/ebab649c3e3da.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=170842032&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "170842032",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-170842032"
-  },
-  {
-   "id": "bid-170842006",
-   "type": "bid",
-   "title": "2026년 2차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2026-04-14",
-   "views": 467,
-   "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2026년-2차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에",
-   "content": "(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2026년-2차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에 참여할 (예비)사회적기업 및 사회적협동조합을 모집하오니, 많은 참여 바랍니다.\n\n2026년 4월 14일\n\n사단법인 기업과공동체 이사장",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/170842006_1.jpg\" alt=\"496c12cb0b5c8.png\" loading=\"lazy\"></p><p>(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2026년-2차 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에 참여할 (예비)사회적기업 및 사회적협동조합을 모집하오니, 많은 참여 바랍니다.</p><p> </p><p>2026년 4월 14일</p><p>사단법인 기업과공동체 이사장</p></div>",
-   "images": [
-    "assets/img/posts/170842006_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업.hwp",
-     "size": "85KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/b5e39044e3c03.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "2774KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/6447fda2b3377.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=170842006&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "170842006",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-170842006"
-  },
-  {
-   "id": "bid-170481901",
-   "type": "bid",
-   "title": "2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2026-03-21",
-   "views": 679,
-   "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "제2026-02 호",
-   "content": "제2026-02 호\n\n2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업 모집공고\n\n(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에 참여할 (예비)사회적기업 및 사회적협동조합을 모집하오니, 많은 참여 바랍니다.\n\n2026년 3월 23일\n\n사단법인 기업과공동체 이사장",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/170481901_1.jpg\" alt=\"5677f09d534cc.jpg\" loading=\"lazy\"></p><p>제2026-02 호</p><p>2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업 모집공고</p><p>(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에 참여할 (예비)사회적기업 및 사회적협동조합을 모집하오니, 많은 참여 바랍니다.</p><p> </p><p>2026년 3월 23일</p><p>사단법인 기업과공동체 이사장</p></div>",
-   "images": [
-    "assets/img/posts/170481901_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2026년 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업.hwp",
-     "size": "85KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/2364eccf1cb51.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "2774KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/e25de6917d9fb.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=170481901&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "170481901",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-170481901"
-  },
-  {
-   "id": "bid-170481746",
-   "type": "bid",
-   "title": "2026년 저소득 근로자, 자영업자(소상공인,프리랜서) 등을 위한 생활안정신용대출 공고",
-   "date": "2026-03-21",
-   "views": 903,
-   "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "제2026-001호",
-   "content": "제2026-001호\n\n저소득층 및 근로자, 자영업자(소상공인, 프리랜서)등을 위한 생활안정 신용대출사업 공고\n\n(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 위한 신용 대출 사업을 실시하오니, 많은 참여 바랍니다.\n\n2026년 3월 23일\n\n사단법인 기업과공동체 이사장",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/170481746_1.jpg\" alt=\"3aa2f65b1ace0.jpg\" loading=\"lazy\"></p><p><strong>제2026-001호<br></strong></p><p><strong>저소득층 및 근로자, 자영업자(소상공인, 프리랜서)등을 위한 생활안정 신용대출사업 공고</strong></p><p><strong>(사)기업과공동체는 서민금융진흥원과 함께 동남권 서민생활의 안정과 경제·사회의 균형있는 발전에 이바지하기 위하여 서민의 금융을 지원하고 있는바, 저소득층의 생활안정(주거, 의료, 교육)을 지원하기 위한 신용 대출 사업을 실시하오니, 많은 참여 바랍니다.</strong></p><p><br></p><p><strong>2026년 3월 23일</strong></p><p><strong>사단법인 기업과공동체 이사장</strong></p></div>",
-   "images": [
-    "assets/img/posts/170481746_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2026년 상반기 생활안정 신용대출사업.hwp",
-     "size": "291KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/969bde4e2a3e1.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "593KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/3ea2ced3b9d22.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=170481746&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "170481746",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-170481746"
-  },
-  {
-   "id": "bid-168595369",
-   "type": "bid",
-   "title": "2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업(연장)",
-   "date": "2025-11-14",
-   "views": 462,
-   "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업(연장공고)",
-   "content": "2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업(연장공고)\n\n(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에 참여할 (예비)사회적기업 및 사회적협동조합을 모집하오니, 많은 참여 바랍니다.\n\n2025년 11월 14일\n\n사단법인 기업과공동체 이사장",
-   "bodyHtml": "<div><p>2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업(연장공고)</p><p><br></p><p>(사)기업과공동체는 서민금융진흥원과 함께 동남권 사회적경제기업이 안정적이고 지속적으로 성장할 수 있도록 지원하고자, 「2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업」에 참여할 (예비)사회적기업 및 사회적협동조합을 모집하오니, 많은 참여 바랍니다.</p><p> </p><p>2025년 11월 14일</p><p>사단법인 기업과공동체 이사장</p><p> </p></div>",
+   "badge": "한국사회적기업진흥원",
+   "summary": "고용노동부와 한국사회적기업진흥원이 (예비)사회적기업의 금융 부담 완화를 위해 2027년 이차보전 지원사업을 추진합니다. 신용보증기금 전 지점(1588-6565) 취급, 진흥원 성장지원팀(031-697-7764).",
+   "content": "고용노동부와 한국사회적기업진흥원은 (예비)사회적기업의 금융 부담 완화를 위해 2027년 이차보전 지원사업을 추진합니다.\n\n신청·문의: 신용보증기금 1588-6565(전 지점 취급) · 한국사회적기업진흥원 성장지원팀 031-697-7764\n\n세부 지원내용과 신청방법은 원문 공고문과 첨부된 사업 안내자료를 확인해 주세요.",
+   "bodyHtml": "",
    "images": [],
-   "files": [
-    {
-     "name": "(공고) 2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업(연장).hwp",
-     "size": "96KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/a37c98ba9ffbf.hwp"
-    },
-    {
-     "name": "(필수) 개인 및 기업(신용)정보 수집·이용·제공·조회 동의서.hwp",
-     "size": "129KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/66b0d94e1a150.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "2774KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/3c3cb7ca30fe2.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=168595369&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "168595369",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-168595369"
+   "files": [],
+   "sourceUrl": "https://www.socialenterprise.or.kr/homepage/bbs/boardView.do?bsIdx=10002&bIdx=252948&page=1&menuId=822",
+   "origin": "유관기관 원문 공고 (관리자 등록)",
+   "createdAt": "2026-12-31T23:55:00+09:00",
+   "updatedAt": "2026-12-31T23:55:00+09:00"
   },
   {
-   "id": "bid-168254900",
-   "type": "bid",
-   "title": "2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업",
-   "date": "2025-10-19",
-   "views": 471,
+   "id": "org-20261231-02",
+   "type": "org",
+   "title": "[고용노동부] 2027년도 사회연대경제 지역생태계 활성화 사업 공모 (~1.27.)",
+   "date": "2026-12-30",
+   "views": 0,
    "pinned": false,
-   "badge": "성장혁신 대출",
-   "summary": "",
-   "content": "",
-   "bodyHtml": "<div><p><img src=\"assets/img/posts/168254900_1.jpg\" alt=\"ae1337a48ec1c.png\" loading=\"lazy\"></p></div>",
-   "images": [
-    "assets/img/posts/168254900_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2025년 하반기 서민금융진흥원과 함께하는 사회적경제기업 성장 혁신 대출 사업.hwp",
-     "size": "85KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/706c11fcdc4b0.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "2774KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/8020d746216f8.zip"
-    },
-    {
-     "name": "붙임.1 사회적기업 신용평가 신청 안내.pdf",
-     "size": "3735KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/5ee1f01c08845.pdf"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=168254900&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "168254900",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-168254900"
+   "badge": "고용노동부",
+   "summary": "신청기간 2026.12.30.(수)~2027.1.27.(수). 비수도권 지방정부(기초지자체 단독 신청 가능, 사회적기업 1개소 이상 필수). 전략사업(노동통합·통합돌봄)별 국비 최대 3.5억 원(총사업비 최대 7억 원, 국비·지방비 50:50).",
+   "content": "고용노동부가 2027년도 사회연대경제 지역생태계 활성화 사업 공모 공고를 냈습니다.\n\n· 신청기간: 2026.12.30.(수) ~ 2027.1.27.(수)\n· 신청대상: 비수도권 지방정부(기초지자체 단독 신청 가능, 사회적기업 1개소 이상 필수)\n· 지원규모: 전략사업(노동통합·통합돌봄)별 국비 최대 3.5억 원(총사업비 최대 7억 원, 국비·지방비 50:50)\n· 문의: 고용노동부 사회적기업과 044-202-7429\n\n세부 내용은 원문 공고와 첨부파일을 확인해 주세요.",
+   "bodyHtml": "",
+   "images": [],
+   "files": [],
+   "sourceUrl": "https://moel.go.kr/news/notice/noticeView.do?bbs_seq=20261201796",
+   "origin": "유관기관 원문 공고 (관리자 등록)",
+   "createdAt": "2026-12-31T23:55:00+09:00",
+   "updatedAt": "2026-12-31T23:55:00+09:00"
   },
   {
-   "id": "bid-168215893",
-   "type": "bid",
-   "title": "2025년 하반기 저소득층 및 근로자, 자영업자(소상공인, 프리랜서) 등을 위한 생활안정 신용대출사업 참여자 모집 공고",
-   "date": "2025-10-15",
-   "views": 802,
+   "id": "org-20261231-03",
+   "type": "org",
+   "title": "[부산광역시] 2027년 부산광역시 마을기업 모집 공고 (1.4.~1.8.)",
+   "date": "2026-12-28",
+   "views": 0,
    "pinned": false,
-   "badge": "생활안정 신용대출",
-   "summary": "2025년 하반기 저소득층 및 근로자, 자영업자(소상공인, 프리랜서)등을 위한 생활안정 신용대출사업 참여자 모집 공고",
-   "content": "2025년 하반기 저소득층 및 근로자, 자영업자(소상공인, 프리랜서)등을 위한 생활안정 신용대출사업 참여자 모집 공고\n\n자세한 사항은 첨부파일 확인바랍니다.",
-   "bodyHtml": "<div><p>2025년 하반기 저소득층 및 근로자, 자영업자(소상공인, 프리랜서)등을 위한 생활안정 신용대출사업 참여자 모집 공고</p><p><img src=\"assets/img/posts/168215893_1.jpg\" alt=\"6d6be4f40524c.jpg\" loading=\"lazy\"></p><p>자세한 사항은 첨부파일 확인바랍니다.</p></div>",
-   "images": [
-    "assets/img/posts/168215893_1.jpg"
-   ],
-   "files": [
-    {
-     "name": "(공고) 2025년 하반기 생활안정 신용대출사업.hwp",
-     "size": "274KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/a37095876c6b8.hwp"
-    },
-    {
-     "name": "붙임파일.zip",
-     "size": "1783KB",
-     "url": "https://cdn.imweb.me/upload/S20250905376db89c26ebc/dc907b7d18036.zip"
-    }
-   ],
-   "sourceUrl": "https://www.bsen.co.kr/review/?bmode=view&idx=168215893&t=board",
-   "sourceBoard": "review",
-   "sourceIdx": "168215893",
-   "origin": "bsen.co.kr 이관",
-   "copyOf": "notice-168215893"
+   "badge": "부산광역시",
+   "summary": "신청기간 2027.1.4.(월)~1.8.(금) 18:00. 신규(1차) 5천만 원, 재지정(2차) 3천만 원, 고도화(3차) 2천만 원 지원(자부담 20%, 청년·인구감소지역 10%).",
+   "content": "부산광역시가 2027년 부산광역시 마을기업(신규·재지정·고도화) 모집 공고를 냈습니다.\n\n· 신청기간: 2027.1.4.(월) ~ 1.8.(금) 18:00까지\n· 지원내용: 신규(1차) 5천만 원, 재지정(2차) 3천만 원, 고도화(3차) 2천만 원 (자부담 보조금의 20% 이상, 청년·인구감소지역 10%)\n· 자립 지원: 교육, 경영 컨설팅, 판로지원, 네트워크 구축 등\n\n세부 요건과 제출서류는 원문 공고와 첨부파일을 확인해 주세요.",
+   "bodyHtml": "",
+   "images": [],
+   "files": [],
+   "sourceUrl": "https://gijang.go.kr/board/view.gijang?boardId=BBS_0000002&dataSid=251837&menuCd=DOM_000000101001001000&paging=ok&startPage=1",
+   "origin": "유관기관 원문 공고 (관리자 등록)",
+   "createdAt": "2026-12-31T23:55:00+09:00",
+   "updatedAt": "2026-12-31T23:55:00+09:00"
+  },
+  {
+   "id": "org-20261231-04",
+   "type": "org",
+   "title": "[한국사회적기업진흥원] 2027년 LH 임대주택 승강기 교체공사 주거약자 이동보조사업 추천기업 모집공고 (~1.4. 10시)",
+   "date": "2026-12-22",
+   "views": 0,
+   "pinned": false,
+   "badge": "한국사회적기업진흥원",
+   "summary": "LH와 연계해 임대주택 승강기 교체공사 기간 거동 불편 입주민의 이동을 돕는 용역 추천기업 모집. 마감 2027.01.04.(월) 10:00.",
+   "content": "한국사회적기업진흥원이 한국토지주택공사(LH)와 연계해 임대주택 승강기 교체공사 기간 동안 거동이 불편한 입주민의 이동을 돕는 「2027년 LH 임대주택 승강기 교체공사 주거약자 이동보조사업」 참여기업을 추천·모집합니다.\n\n· 마감: 2027.01.04.(월) 10:00까지\n· 용역·단가 등 과업 관련 문의: 한국토지주택공사(LH)\n· 추천 절차·일정 문의: 한국사회적기업진흥원\n\n세부 내용은 원문 공고와 첨부파일을 확인해 주세요.",
+   "bodyHtml": "",
+   "images": [],
+   "files": [],
+   "sourceUrl": "https://www.socialenterprise.or.kr/homepage/bbs/boardView.do?bsIdx=10002&bIdx=252942&page=1&menuId=822",
+   "origin": "유관기관 원문 공고 (관리자 등록)",
+   "createdAt": "2026-12-31T23:55:00+09:00",
+   "updatedAt": "2026-12-31T23:55:00+09:00"
+  },
+  {
+   "id": "org-20261231-05",
+   "type": "org",
+   "title": "[한국사회적기업진흥원] 2027 KT알파 쇼핑 '가치&같이' 방송 참여기업 모집 공고 (~1.29.)",
+   "date": "2026-12-08",
+   "views": 0,
+   "pinned": false,
+   "badge": "한국사회적기업진흥원",
+   "summary": "신청기간 2026.12.08.~2027.01.29.(금) 13:00. 홈쇼핑 적합 상품을 생산하는 (예비)사회적기업 대상 최소 1회 방송 송출 및 수수료 우대(STORE36.5 가입 필수, 문의 031-697-7835).",
+   "content": "한국사회적기업진흥원이 KT알파 쇼핑과 연계해 사회적기업의 판로 개척을 지원하기 위해 '가치&같이' 방송 참여기업을 모집합니다.\n\n· 신청기간: 2026.12.08. ~ 2027.01.29.(금) 13:00\n· 지원내용: 기업당 최소 1회 KT알파 쇼핑 방송 송출 및 판매수수료 우대\n· 신청방법: 이메일 접수(estore@ikosea.or.kr) · STORE36.5 회원가입 필수\n· 문의: 한국사회적기업진흥원 판로지원팀 031-697-7835\n\n세부 내용은 원문 공고와 첨부파일을 확인해 주세요.",
+   "bodyHtml": "",
+   "images": [],
+   "files": [],
+   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128357",
+   "origin": "유관기관 원문 공고 (관리자 등록)",
+   "createdAt": "2026-12-31T23:55:00+09:00",
+   "updatedAt": "2026-12-31T23:55:00+09:00"
   },
   {
    "id": "org-177136939",
