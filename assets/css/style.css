@@ -698,3 +698,40 @@ section[id],div[id]{scroll-margin-top:86px}
   .press-sum{font-size:13px}
   .press-card-top .press-date{margin-left:0}
 }
+
+/* ---------- 홈 상단 「소식」 3탭 (신뢰 띠 바로 아래 주인공 자리) ---------- */
+.news-top{background:var(--cream);border-bottom:1px solid var(--line);padding:32px 0 44px}
+.news-top .news-head{margin-bottom:10px}
+.news-top .section-title{font-size:clamp(24px,2.6vw,32px)}
+.news-top .section-sub{margin-top:6px;font-size:14px}
+.news-top .news-tabbar{margin-bottom:14px}
+.news-top .news-feeds{min-height:0}
+/* 데스크톱: 풀폭 2×2 카드 그리드 */
+@media (min-width:861px){
+  .news-top .news-feed{background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible}
+  .news-top .feed-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .news-top .feed-item{background:#fff;border:1px solid var(--line);border-top:2px solid var(--ink);border-radius:4px 4px 16px 16px;box-shadow:var(--shadow);overflow:hidden}
+  .news-top .feed-item + .feed-item{border-top:2px solid var(--ink)}
+  .news-top .feed-link{height:100%;padding:18px 22px 20px}
+  .news-top .feed-title{font-size:17px}
+}
+@media (max-width:620px){
+  .news-top{padding:22px 0 34px}
+  .news-top .news-head{margin-bottom:10px}
+  .news-top .section-title{font-size:23px}
+  .news-top .section-sub{margin-top:4px;font-size:13px}
+  .news-top .news-tabbar{margin-bottom:12px}
+  .news-top .news-plus{width:42px;height:42px}
+  .news-top .news-plus svg{width:20px;height:20px}
+}
+
+/* ---------- 홈 하단 후원·투명경영 안내 (소식 3탭에서 분리) ---------- */
+.support{background:var(--cream);padding:56px 0 60px}
+.support-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.support-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+@media (max-width:980px){
+  .support-grid{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:620px){
+  .support{padding:40px 0 46px}
+}
