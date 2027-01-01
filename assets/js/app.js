@@ -33,15 +33,27 @@
   var menuToggle = document.getElementById('menuToggle');
   var mobileNav = document.getElementById('mobileNav');
   if (menuToggle && mobileNav) {
-    menuToggle.addEventListener('click', function () {
-      var open = mobileNav.classList.toggle('is-open');
+    var setMenu = function (open) {
+      mobileNav.classList.toggle('is-open', open);
       menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    };
+    menuToggle.addEventListener('click', function () {
+      setMenu(!mobileNav.classList.contains('is-open'));
     });
     mobileNav.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') {
-        mobileNav.classList.remove('is-open');
-        menuToggle.setAttribute('aria-expanded', 'false');
+      if (e.target.closest && e.target.closest('a')) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && mobileNav.classList.contains('is-open')) {
+        setMenu(false);
+        menuToggle.focus();
       }
+    });
+    document.addEventListener('click', function (e) {
+      if (!mobileNav.classList.contains('is-open')) return;
+      if (mobileNav.contains(e.target) || menuToggle.contains(e.target)) return;
+      setMenu(false);
     });
   }
 
@@ -60,20 +72,19 @@
     donate: {
       tag: '투명경영 · 후원',
       title: '기부금 문의',
-      html: '<p>사단법인 기업과공동체 <b>후원방법 안내</b> — 전화 또는 이메일로 연락해 주시면 후원 절차를 안내드립니다.</p>'
+      html: '<p>사단법인 기업과공동체 <b>후원방법 안내</b>. 전화 또는 이메일로 연락해 주시면 후원 절차를 안내드립니다.</p>'
         + '<table class="m-table"><tbody>'
         + '<tr><th scope="row">전화</th><td><a href="tel:0518038388" style="color:var(--green);font-weight:800">051-803-8388</a> (평일 10:00~17:00)</td></tr>'
         + '<tr><th scope="row">이메일</th><td><a href="mailto:bsen8388@naver.com" style="color:var(--green);font-weight:800">bsen8388@naver.com</a></td></tr>'
         + '<tr><th scope="row">주소</th><td>부산광역시 수영구 구락로 150, 1층</td></tr>'
         + '</tbody></table>'
-        + '<p class="m-small">※ 온라인 기부금 문의 폼은 개편 시 연결됩니다. 현재는 위 연락처로 문의해 주세요.</p>'
+        + '<p class="m-small">※ 전화 또는 이메일로 문의해 주시면 후원 절차와 방법을 안내해 드립니다. (평일 10:00~17:00)</p>'
         + '<div class="m-actions"><a href="tel:0518038388">전화하기</a><a class="ghost" href="mailto:bsen8388@naver.com">이메일 보내기</a></div>'
     },
     privacy: {
-      tag: '투명경영 · 초안',
+      tag: '투명경영',
       title: '개인정보처리방침',
-      html: '<div class="m-notice">이 문서는 리뉴얼 시안용 <b>초안</b>입니다. 정식 게시 전 실제 수집 항목·보유 기간을 법률 검토 후 확정합니다.</div>'
-        + '<h3>1. 수집하는 개인정보 항목</h3>'
+      html: '<h3>1. 수집하는 개인정보 항목</h3>'
         + '<p>문의·상담 접수 시 성함, 연락처, 이메일, 문의 내용을 수집합니다. 대출 신청 시에는 신청서류에 기재된 정보를 수집합니다.</p>'
         + '<h3>2. 수집·이용 목적</h3>'
         + '<p>문의 응대, 대출 신청 접수·심사 안내, 후원·기부금 문의 응대</p>'
@@ -85,10 +96,9 @@
         + '<p>사단법인 기업과공동체 · 051-803-8388 · bsen8388@naver.com · 부산광역시 수영구 구락로 150, 1층</p>'
     },
     terms: {
-      tag: '투명경영 · 초안',
+      tag: '투명경영',
       title: '이용약관',
-      html: '<div class="m-notice">이 문서는 리뉴얼 시안용 <b>초안</b>입니다. 정식 게시 전 법률 검토 후 확정합니다.</div>'
-        + '<h3>1. 목적</h3><p>이 약관은 사단법인 기업과공동체 홈페이지의 이용 조건과 절차를 정합니다.</p>'
+      html: '<h3>1. 목적</h3><p>이 약관은 사단법인 기업과공동체 홈페이지의 이용 조건과 절차를 정합니다.</p>'
         + '<h3>2. 콘텐츠 저작권</h3><p>홈페이지에 게시된 콘텐츠와 사진의 저작권은 사단법인 기업과공동체에 있습니다.</p>'
         + '<h3>3. 금융상품 안내</h3><p>홈페이지의 대출 안내는 참고용 안내이며, 실제 한도·금리·기간과 지원 여부는 심사 결과에 따라 달라질 수 있습니다.</p>'
         + '<h3>4. 문의</h3><p>051-803-8388 · bsen8388@naver.com</p>'
@@ -507,7 +517,7 @@
         if (p.sourceUrl) {
           originEl.hidden = false;
           var legacy = !p.origin || p.origin === 'bsen.co.kr 이관';
-          var originLead = legacy ? '이 게시물은 기존 bsen.co.kr 게시판에서 이관된 글입니다.' : '유관기관이 공고한 원문으로 연결됩니다.';
+          var originLead = legacy ? '이 게시물의 원문은 기존 bsen.co.kr 게시판에서 확인할 수 있습니다.' : '유관기관이 공고한 원문으로 연결됩니다.';
           originEl.innerHTML = originLead + ' · <a href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">원문 보기 ↗</a>';
         } else { originEl.hidden = true; }
       }
@@ -538,14 +548,28 @@
     if (!root) return;
     var slides = $all('.hero-slide', root);
     var dots = $all('.hc-dot', root);
-    var prevBtn = $('.hc-prev', root), nextBtn = $('.hc-next', root);
+    var prevBtn = $('.hc-prev', root), nextBtn = $('.hc-next', root), pauseBtn = $('.hc-pause', root);
     if (slides.length < 2) return;
     var cur = 0;
     var interval = parseInt(root.getAttribute('data-interval') || '4500', 10) || 4500;
-    var timer = null, paused = false;
+    var timer = null, userPaused = false, hoverPaused = false, focusPaused = false, forcePlay = false;
+    var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 
+    function reduced() { return !!(mq && mq.matches); }
+    function isPaused() { return userPaused || (reduced() && !forcePlay); }
+    function canRun() { return !isPaused() && !hoverPaused && !focusPaused && !document.hidden; }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function start() { stop(); if (!paused) timer = setInterval(function () { go(cur + 1); }, interval); }
+    function start() {
+      stop();
+      if (canRun()) timer = setInterval(function () { go(cur + 1); }, interval);
+    }
+    function syncBtn() {
+      var paused = isPaused();
+      root.classList.toggle('is-paused', paused);
+      if (!pauseBtn) return;
+      pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      pauseBtn.setAttribute('aria-label', paused ? '배너 자동 넘김 다시 재생' : '배너 자동 넘김 일시정지');
+    }
     function go(i) {
       cur = (i + slides.length) % slides.length;
       slides.forEach(function (s, k) {
@@ -558,19 +582,32 @@
         d.classList.toggle('is-active', on);
         if (on) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
       });
-      start();
     }
 
     dots.forEach(function (d) {
-      d.addEventListener('click', function () { go(parseInt(d.getAttribute('data-go'), 10) || 0); });
+      d.addEventListener('click', function () { go(parseInt(d.getAttribute('data-go'), 10) || 0); start(); });
     });
-    if (prevBtn) prevBtn.addEventListener('click', function () { go(cur - 1); });
-    if (nextBtn) nextBtn.addEventListener('click', function () { go(cur + 1); });
+    if (prevBtn) prevBtn.addEventListener('click', function () { go(cur - 1); start(); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { go(cur + 1); start(); });
+    if (pauseBtn) pauseBtn.addEventListener('click', function () {
+      if (isPaused()) { userPaused = false; forcePlay = true; }
+      else { userPaused = true; }
+      syncBtn();
+      start();
+    });
 
-    // 마우스 호버 시 자동 전환 일시정지
-    root.addEventListener('mouseenter', function () { paused = true; stop(); });
-    root.addEventListener('mouseleave', function () { paused = false; start(); });
+    // 마우스를 올리거나 키보드 포커스가 머무는 동안 자동 전환 일시정지
+    root.addEventListener('mouseenter', function () { hoverPaused = true; stop(); });
+    root.addEventListener('mouseleave', function () { hoverPaused = false; start(); });
+    root.addEventListener('focusin', function () { focusPaused = true; stop(); });
+    root.addEventListener('focusout', function (e) {
+      if (!root.contains(e.relatedTarget)) { focusPaused = false; start(); }
+    });
     document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+    if (mq) {
+      if (mq.addEventListener) mq.addEventListener('change', function () { syncBtn(); start(); });
+      else if (mq.addListener) mq.addListener(function () { syncBtn(); start(); });
+    }
 
     // 모바일 터치 스와이프 (좌우로 40px 이상)
     var sx = 0, sy = 0, tracking = false;
@@ -582,14 +619,15 @@
       if (!tracking) return; tracking = false;
       var t = e.changedTouches && e.changedTouches[0]; if (!t) return;
       var dx = t.clientX - sx, dy = t.clientY - sy;
-      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(cur + (dx < 0 ? 1 : -1));
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { go(cur + (dx < 0 ? 1 : -1)); start(); }
     }, { passive: true });
 
     root.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
-      else if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); start(); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); start(); }
     });
 
+    syncBtn();
     start();
   }
 
